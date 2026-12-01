@@ -1962,39 +1962,71 @@ footer {
 <main>
 
 <!-- INICIO -->
-
 <section class="hero" id="inicio">
     <div class="container">
         <div class="hero-content">
 
-            <div class="live-label">
-                <span class="live-dot"></span>
-                RADIO CRISTIANA EN LÍNEA
-            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:35px;flex-wrap:wrap;">
 
-            <h1>
-                Una voz de esperanza,
-                <span>un mensaje de vida.</span>
-            </h1>
+                <!-- TEXTO PRINCIPAL -->
+                <div style="flex:1;min-width:280px;">
 
-            <p>
-                Bienvenidos a RADIO IPUL, un espacio creado para
-                compartir la Palabra de Dios, transmitir esperanza,
-                fortalecer la fe y llevar un mensaje de salvación
-                a cada corazón.
-            </p>
+                    <div class="live-label">
+                        <span class="live-dot"></span>
+                        RADIO CRISTIANA EN LÍNEA
+                    </div>
 
-            <div class="hero-buttons">
+                    <h1>
+                        Una voz de esperanza,
+                        <span>un mensaje de vida.</span>
+                    </h1>
 
-                <a href="#nosotros" class="btn btn-outline">
-                    CONÓCENOS
-                </a>
+                    <p>
+                        Bienvenidos a RADIO IPUL, un espacio creado para
+                        compartir la Palabra de Dios, transmitir esperanza,
+                        fortalecer la fe y llevar un mensaje de salvación
+                        a cada corazón.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#nosotros" class="btn btn-outline">
+                            CONÓCENOS
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- RADIO IPUL EN VIVO -->
+                <div style="flex:1;min-width:280px;max-width:480px;text-align:center;background:#052E71;padding:22px;border-radius:15px;color:white;">
+
+                    <h2>RADIO IPUL EN VIVO</h2>
+
+                    <p>Una voz de esperanza, fe y salvación para todas las naciones.</p>
+
+                    <div
+                        data-type="newStreamPlayer"
+                        data-publicToken="445cf035-00f4-4ff6-b15f-3f96536c4820"
+                        data-theme="light"
+                        data-color="e81e4d"
+                        data-channelId=""
+                        data-rendered="false"
+                        class="cstrEmbed">
+
+                        <a href="https://www.caster.fm">Shoutcast Hosting</a>
+                        <a href="https://www.caster.fm">Stream Hosting</a>
+                        <a href="https://www.caster.fm">Radio Server Hosting</a>
+
+                    </div>
+
+                </div>
+
             </div>
 
         </div>
     </div>
 </section>
 
+<script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
 <!-- NOSOTROS -->
 
 <section class="about" id="nosotros">
